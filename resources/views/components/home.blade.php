@@ -389,7 +389,7 @@
                         </div>
                         <div class="col-lg-3">
                            <div class="spot-div">
-                              <a href="https://www.isuw.in/partnership-opportunity-information" target="_blank">
+                              <a href="https://www.energysingularitysummit.com/partnership-opportunity-information" target="_blank">
                                  <img src="images/spot02.png" class="logo-img " alt="...">
                                  <h3>Participation 
                                     Opportunities
