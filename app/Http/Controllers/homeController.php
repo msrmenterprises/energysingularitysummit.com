@@ -12,7 +12,7 @@ class homeController extends Controller
         ->orderByDesc('displayBanner')
         ->orderBy('bannerId')
         ->get();
-      $speakersr24 = DB::table('speakers2026')->get();
+      $speakersr24 = DB::table('speakers2027')->get();
       $exhibitors = DB::table('exhibitors2022')->get();
       $utilitycategory = DB::table('utilitycategory2022')->get();
       $utilityimages = DB::table('utilityimages')->get();

@@ -21,7 +21,7 @@ class Speakers extends Controller
     }
     public function showspeaker24()
     {
-      $speakersr24 = DB::table('speakers2026')->orderBy('name')->get();
+      $speakersr24 = DB::table('speakers2027')->orderBy('name')->get();
      return view('components.speakers',compact('speakersr24'));
 
     }
@@ -48,7 +48,7 @@ class Speakers extends Controller
     public function showDetailspkeaker24($id)
     { 
       
-      $speaker24 = DB::table('speakers2026')->where('id', '=', $id)->get()->first();
+      $speaker24 = DB::table('speakers2027')->where('id', '=', $id)->get()->first();
    
      return view('components.speakerdetail2024',compact('speaker24'));
      
