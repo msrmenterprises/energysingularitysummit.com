@@ -8,8 +8,8 @@
   
 </style> 
  <div class="k_cheading">
-		<h1>ISUW 2026 <span class="k_greencolor">Master Classes</span> </h1>
-		<h4 style="text-align:center;">10th March 2026</h4>
+		<h1>TESS 2027 <span class="k_greencolor">Master Classes</span> </h1>
+		<h4 style="text-align:center;">06th April 2027</h4>
 		<img src="/public/uploads/images/kborder_bottom.png" alt=""> 
 	</div>
 	<div class="accordion accordion-flush" id="accordionFlushExample">
@@ -17,13 +17,12 @@
  <div class="accordion-item">
     <h2 class="accordion-header" id="flush-headingOne">
       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsewinners-2" aria-expanded="false" aria-controls="flush-collapsewinners-2">
-       <H4 style="color: green;"><strong>10th March 2026 (Tuesday) - ISUW Master Classes  </strong></H4>
+       <H4 style="color: green;"><strong>06th April 2027 (Tuesday) - TESS Master Classes  </strong></H4>
       </button>
     </h2>
     <div id="flush-collapsewinners-2" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
       <div class="accordion-body">
         <ul style="margin-left:21px">
-            <li>Cyber Security for Digital Utilities</li>
             <li>Agentic AI: How to Build and Deploy AI Agents</li>
         </ul><br/>
       <p>Please Note 
