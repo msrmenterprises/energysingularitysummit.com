@@ -195,34 +195,62 @@
 }
 
    .isuw-speark .responsive .sprk-box {
-      min-height: 360px;
+      position: relative;
+      box-sizing: border-box;
+      min-height: 589px;
+      padding: 18px 18px 22px;
       display: flex !important;
       flex-direction: column;
-      border: 1px solid #e6e6e6;
+      align-items: center;
+      background: #fff;
+      border: 1px solid rgba(44, 58, 100, 0.08);
+      border-radius: 12px;
+      box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
    }
 
    .isuw-speark .responsive .sprk-box.slick-slide {
-      height: auto !important;
+      height: 589px !important;
+   }
+
+   .isuw-speark .responsive .sprk-box::after {
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgba(44, 58, 100, 0.12);
+      border-radius: 9px;
+      content: '';
+      pointer-events: none;
    }
 
    .isuw-speark .responsive .sprk-box img,
    .isuw-speark .responsive .sprk-box.slick-slide img {
+      box-sizing: border-box;
       width: 100% !important;
-      height: auto !important;
-      aspect-ratio: 3 / 4;
+      height: 290px !important;
+      flex: 0 0 290px;
       object-fit: cover;
       object-position: top center;
       border-radius: 10px;
       margin-bottom: 12px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
    }
 
    .isuw-speark .responsive .sprk-box h5 {
-      margin-bottom: 8px;
-      min-height: 48px;
+      font-size: 22px;
+      min-height: 66px;
+      margin-bottom: 10px;
    }
 
-   .isuw-speark .responsive .sprk-box p:last-child {
+   .isuw-speark .responsive .sprk-box .speaker-company {
+      font-size: 20px;
+      line-height: 1.35;
+      min-height: 108px;
+      margin-bottom: 10px;
+   }
+
+   .isuw-speark .responsive .sprk-box .speaker-bio {
       margin-top: auto;
+      margin-bottom: 0;
+      font-size: 16px;
    }
 
 @media (max-width: 991px) {
@@ -253,7 +281,7 @@
     }
 
    .isuw-speark .responsive .sprk-box {
-      min-height: 330px;
+      min-height: 589px;
    }
 }
 
@@ -281,7 +309,25 @@
     }
 
    .isuw-speark .responsive .sprk-box {
-      min-height: 300px;
+      min-height: 560px;
+   }
+
+   .isuw-speark .responsive .sprk-box.slick-slide {
+      height: 560px !important;
+   }
+
+   .isuw-speark .responsive .sprk-box img,
+   .isuw-speark .responsive .sprk-box.slick-slide img {
+      height: 260px !important;
+      flex-basis: 260px;
+   }
+
+   .isuw-speark .responsive .sprk-box h5 {
+      font-size: 20px;
+   }
+
+   .isuw-speark .responsive .sprk-box .speaker-company {
+      font-size: 18px;
    }
 }
 </style>
@@ -804,8 +850,8 @@
                   <div class="sprk-box">
                      <img src="{{$speaker24->imageUrl}}" class="img-fluid" alt="{{$speaker24->name}}" loading="lazy">
                      <h5>{{$speaker24->name}}</h5>
-                     <p>{!! nl2br(e($speaker24->company)) !!}</p>
-                     <p><a href="speaker24/{{$speaker24->id}}" class="text-warning">Read bio...</a></p>
+                     <p class="speaker-company">{!! nl2br(e($speaker24->company)) !!}</p>
+                     <p class="speaker-bio"><a href="speaker24/{{$speaker24->id}}" class="text-warning">Read bio...</a></p>
                   </div>
                   @endif
                   @endforeach
