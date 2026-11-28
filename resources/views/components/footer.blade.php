@@ -54,7 +54,7 @@ color:#EF7B00;
                      <li>ISGF President's Award for the Best Contribution towards Energy Transition in India</li>
                       </ol>
 					 <div class="register-now">
-					 <a href="http://www.isuw.in/innovation-awards" class="button" target="_blank">Read details</a>
+					 <a href="https://www.energysingularitysummit.com/innovation-awards" class="button" target="_blank">Read details</a>
 					
 					 </div>
 					 <br/>
@@ -80,7 +80,7 @@ color:#EF7B00;
                      <p>Technical Tours* and Cultural Tours*</p>
                   </div>
 				   <div class="register-now">
-					 <a href="http://www.isuw.in/conference-agenda-and-program" class="button" target="_blank">Program Agenda</a>
+					 <a href="https://www.energysingularitysummit.com/conference-agenda-and-program" class="button" target="_blank">Program Agenda</a>
 					 </div>
                </div>
                   <div class="col-lg-3">
