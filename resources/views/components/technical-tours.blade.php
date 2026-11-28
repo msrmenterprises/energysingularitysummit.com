@@ -8,7 +8,7 @@
   
 </style> 
  <div class="k_cheading">
-		<h1>ISUW 2026 <span class="k_greencolor">Technical Tour</span> </h1>
+		<h1>TESS 2027 <span class="k_greencolor">Technical Tours</span> </h1>
 		<h4 style="text-align:center;">14th March 2026</h4>
 		<img src="/public/uploads/images/kborder_bottom.png" alt=""> 
 	</div>
@@ -17,7 +17,7 @@
  <div class="accordion-item">
     <h2 class="accordion-header" id="flush-headingOne">
       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsewinners-2" aria-expanded="false" aria-controls="flush-collapsewinners-2">
-       <H4 style="color: green;"><strong>14th March 2026 (Saturday) - ISUW Technical Tour  </strong></style></H4>
+       <H4 style="color: green;"><strong>10th April 2026 (Saturday) - TESS Technical Tours  </strong></style></H4>
       </button>
     </h2>
     <div id="flush-collapsewinners-2" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
@@ -40,7 +40,7 @@
       </table><br/>
       <p>Please Note 
         <ul style="margin-left:21px">
-            <li>Tour Departure and Arrival will be from ISUW 2026 Venue</li>
+            <li>Tour Departure and Arrival will be from TESS 2027 Venue</li>
 
             <li>Passport and Visa Copy/ Aadhar Card Mandatory</li>
 
