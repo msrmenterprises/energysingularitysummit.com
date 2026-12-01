@@ -74,7 +74,7 @@ color:#EF7B00;
                      <p>TESS Inauguration | TESS Conference &amp; Exhibition | IRED</p>
                      <h5 style="color:#4EBC3C;">Day 4 – 08th April 2027 (Thursday)</h5>
                      <p>TESS Conference &amp; Exhibition | IRED</p>
-                     <h5 style="color:#4EBC3C;">Day 5 – 09th April 2027 (Friday)</h5>
+                     <h5 style="color:#4EBC3C;">Day 5 – 09th April 2a027 (Friday)</h5>
                      <p>TESS Conference &amp; Exhibition | 11th ISGF Innovation Awards Ceremony &amp; Valedictory Function</p>
                      <h5 style="color:#4EBC3C;">Day 6 – 10th April 2027 (Saturday)</h5>
                      <p>Technical Tours* and Cultural Tours*</p>
