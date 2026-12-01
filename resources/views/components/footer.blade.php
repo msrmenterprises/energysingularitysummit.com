@@ -67,9 +67,9 @@ color:#EF7B00;
                   <div class="widget">
                      <h6>TESS 2027 Event Structure</h6>
                      <h5 style="color:#4EBC3C;">Day 1 – 05th April 2027 (Monday)</h5>
-                     <p>IRED (Co-Hosted Event)</p>
+                     <p>Special Workshops</p>
                      <h5 style="color:#4EBC3C;">Day 2 – 06th April 2027 (Tuesday)</h5>
-                     <p>WE3 ASIA (Co-Hosted Event) | TESS Special Workshops | TESS Masterclass</p>
+                     <p>WE3 ASIA (Co-Hosted Event) | IRED (Co-Hosted Event) | IEC–IEEE–BIS Smart Energy Workshop | TESS Masterclass</p>
                      <h5 style="color:#4EBC3C;">Day 3 – 07th April 2027 (Wednesday)</h5>
                      <p>TESS Inauguration | TESS Conference &amp; Exhibition | IRED</p>
                      <h5 style="color:#4EBC3C;">Day 4 – 08th April 2027 (Thursday)</h5>
