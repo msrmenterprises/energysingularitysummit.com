@@ -107,14 +107,15 @@
         <tbody>
           <tr>
             <td><strong>DAY 1 · MONDAY</strong><br>05 April 2027</td>
-            <td>- Co-Hosted Event - <strong>IRED</strong></td>
+            <td>- Special Workshops</td>
           </tr>
           <tr>
             <td><strong>DAY 2 · TUESDAY</strong><br>06 April 2027</td>
             <td>
-              - IEC--IEEE--BIS Smart Energy Workshop<br>
+              - IEC&ndash;IEEE&ndash;BIS Smart Energy Workshop<br>
               - TESS Masterclass<br>
-              - Co-Hosted Event -- <strong>2<sup>nd</sup> WE3 Asia</strong>
+              - Co-Hosted Event &ndash; <strong>IRED</strong><br>
+              - Co-Hosted Event &ndash; <strong>2<sup>nd</sup> WE3 Asia</strong>
             </td>
           </tr>
           <tr>
