@@ -339,11 +339,147 @@
     </h2>
     <div id="flush-collapseeight" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
       <div class="accordion-body">
-        <p style="text-align: center; margin: 0;">
-          <a href="/images/2027/Selected%20111%20Abstracts%20for%20TESS%202027.pdf" target="_blank" rel="noopener">
-            Download Selected Abstracts (PDF)
-          </a>
-        </p>
+        @php
+          $selectedTechnicalPapers = [
+            ["1", "2027001", "Enabling Policies, Regulations and Skilled Workforce", "Negative Floor Price in Indian Electricity Market: Rationale, Economics and Implications", "S K Soonee", "POSOCO"],
+            ["2", "2027002", "Enabling Policies, Regulations and Skilled Workforce", "ESG Enabled Gender Balanced Workforce at BSES", "Munish Sharma", "BSES Rajdhani Power Ltd."],
+            ["3", "2027003", "Enabling Policies, Regulations and Skilled Workforce", "From Renewable Purchase to Renewable Consumption Obligations in Maharashtra: A Regulatory Perspective", "Raviraj Vilas Kadam", "Maharashtra State Electricity Distribution Co. Ltd."],
+            ["4", "2027004", "Smart Microgrids and Resilient Power Systems", "Hybrid Deep Learning and Anomaly Detection for Proactive Solar Inverter Health Monitoring Using Live Plant SCADA Data", "Koduru Sriranga Suprabhath", "L&T Construction"],
+            ["5", "2027005", "Smart Microgrids and Resilient Power Systems", "Islands of Certainty: AI-Enabled Smart Microgrids for Resilient Critical Infrastructure in the Age of AI", "Gaurav Kapoor", "TekUncorked AIIoT Pvt Ltd"],
+            ["6", "2027006", "Smart Microgrids and Resilient Power Systems", "Enhancing Distribution Grid Resilience Through Neutral Current Transformer Based Detection of High Impedance Faults in 11 kV Networks", "Jagannath Singh", "Tp Northern Odisha Distribution Limited"],
+            ["7", "2027007", "Smart Microgrids and Resilient Power Systems", "AI-Enabled Smart Microgrids for Resilient Critical Infrastructure: A Framework for Adaptive Power System Operation", "Mohammedvaris Sannu Khan", "Government Polytechnic Diu"],
+            ["8", "2027008", "Smart Microgrids and Resilient Power Systems", "AI-Driven Self-Healing Distribution Network Through RMU Auto Transfer of Source", "Sukhendu Dash", "TP Western Odisha Distibution Limited"],
+            ["9", "2027009", "Demand-Side Flexibility", "Smart Meters, TOU Tariffs, V2G and AI-Managed Smart Campuses", "Pinaki Sur", "TP Northern Odisha Distributon Limited"],
+            ["10", "2027010", "Demand-Side Flexibility", "Transforming Prosumers into Grid Assets through Behind-the-Meter Storage and Virtual Power Plants for Flexible Distribution Networks in India", "Sachin Rathod", "Gujarat Power Research & Development Cell, GUVNL"],
+            ["11", "2027011", "Demand-Side Flexibility", "Meter 360: Intelligent Consumer Metering Insights for Smarter Utility Operations", "Saksham Gangwar", "Noida Power Company Limited"],
+            ["12", "2027012", "Demand-Side Flexibility", "Smart Meter Installation, Commissioning and the Future: Utility Experience", "R G Nagariya", "Madhya Gujarat Vij Company Limited (MGVCL)"],
+            ["13", "2027013", "Demand-Side Flexibility", "AI-Managed Smart Campuses for Demand-Side Flexibility", "Namrata Singh", "TRC Companies (WSP Global)"],
+            ["14", "2027014", "Demand-Side Flexibility", "Preventing the Second Peak: An AI-Assisted Business Process Framework for Managing Post-Event Rebound in Smart Buildings and Electric-Vehicle Charging", "Subheli Subhechha", "Accenture"],
+            ["15", "2027015", "Demand-Side Flexibility", "Smart Meters, Time-of-Use (TOU) Tariffs, Vehicle-to-Grid (V2G) and AI-Managed Smart Buildings and Campuses", "Rupanjana Debnath", "Siemens"],
+            ["16", "2027016", "Demand-Side Flexibility", "Beyond Billing: Leveraging Advanced Metering Infrastructure as a Demand Response Tool", "Garima Agarwal", "Landis+Gyr Limited"],
+            ["17", "2027017", "Demand-Side Flexibility", "The Meter Is Not the Bottleneck: Metering Data, AI and Demand-Side Flexibility in Latin American Electricity Distribution", "Joaquín Lazo Sánchez", "San Sebastian University"],
+            ["18", "2027018", "Demand-Side Flexibility", "AI-Managed EV Charging as a Demand-Side Flexibility Resource: Peak-Aware Smart Charging under Time-of-Day Tariffs", "Jitendra Singh", "Swami Keshvanand Institute of Technology, Management & Gramothan, Jaipur"],
+            ["19", "2027019", "Demand-Side Flexibility", "Artificial Intelligence-Enabled Electric Vehicle Charging and Demand-Side Management for Renewable-Integrated Smart Grids", "Golla Naresh Kumar", "B V Raju Institute of Technology Narsapur"],
+            ["20", "2027020", "Demand-Side Flexibility", "Smart Meter- Enabled Demand-Side Flexibility", "Srimanta Kumar Parida", "Tata Power Western Odisha Distribution Limited (TPWODL)"],
+            ["21", "2027021", "Demand-Side Flexibility", "Incremental Sales due to Market Competitive Tariff Way for Discom Sustenance", "Billuri Narayana Prasanna", "TP Western Odisha Distribution Limited (TPWODL)"],
+            ["22", "2027022", "Demand-Side Flexibility", "EV based Demand-Side Flexibility Framework for Smart Campuses with V2G Integration", "Nikita Teggi", "Bosch"],
+            ["23", "2027023", "Demand-Side Flexibility", "AI-Driven Demand Side Management in the Indian Power Sector: Orchestrating DERs, EV Flexibility, and Market Integration", "Radhika Garg", "Bosch"],
+            ["24", "2027024", "Demand-Side Flexibility", "Capability Assessment Framework and Digital Readiness Score for Smart Metering Systems: Enabling Demand-Side Flexibility and a Resilient Digital Grid", "Shailendra Goyal", ""],
+            ["25", "2027025", "Demand-Side Flexibility", "Beckn-based Open Network Digital Platform for Scalable, Aggregator-Led Demand Flexibility with BYPL", "Sunil Sharma", "Tata Power Western Odisha Distribution Limited (TPWODL)"],
+            ["26", "2027026", "New Architecture and Control Systems for the Green Grid", "Genetic-Algorithm Coordination of Smart Photovoltaic Inverter Operating Modes for Hosting-Capacity Enhancement in Radial Distribution Feeders", "Kishor Shinde", "Maharashtra State Electricity Distribution Co (MSEDCL)"],
+            ["27", "2027027", "New Architecture and Control Systems for the Green Grid", "Advancing Green Grid Control Systems through IEC 61850 Process Bus: Practical Commissioning Challenges and Solutions", "Akshay Sharma", "Power Grid Corporation of India Limited"],
+            ["28", "2027028", "New Architecture and Control Systems for the Green Grid", "Sustainability as a Control Layer: A Generative and Agentic AI Framework for Grid Lifecycle Sustainability, from Planning to Decommissioning", "Bharat Gupta", "Accenture Technologies"],
+            ["29", "2027029", "Advanced Transmission Infrastructure", "Transmission Topology Optimization Potentials of Network Re-configurations in India", "S K Soonee", "POSOCO"],
+            ["30", "2027030", "Advanced Transmission Infrastructure", "Reliability & Resilience Imperatives of Communication Infrastructure for Advanced Metering Infrastructure", "Vijaya Kamath", "Sensorise Smart Solutions Private Limited"],
+            ["31", "2027031", "Advanced Transmission Infrastructure", "Emerging Transmission Infrastructure in India", "Anish Garg", "Delhi Transco Ltd"],
+            ["32", "2027032", "AI and Digital Superintelligence for Grid Management", "Ambition Ahead of Foundations: Benchmarking AI and Data Readiness in Latin American Electricity Distribution", "Joaquín Lazo Sánchez", "San Sebastian University"],
+            ["33", "2027033", "AI and Digital Superintelligence for Grid Management", "Agentic AI-Orchestrated Digital Twins for Real-Time Autonomous Grid Control and Predictive Resilience in High-AI-Load Power Systems", "Aniket Kumar", "British Petroleum"],
+            ["34", "2027034", "AI and Digital Superintelligence for Grid Management", "A Multi-Objective Hosting-Capacity Enhancement Framework for Low-Voltage Distribution Networks Using Tri-Modal Smart Inverters with Genetic-Algorithm-Coordinated Dispatch", "Kishor Shinde", "Maharashtra State Electricity Distribution Co (MSEDCL)"],
+            ["35", "2027035", "AI and Digital Superintelligence for Grid Management", "Coordinated Smart-Inverter Reactive Dispatch for Power-Quality Compliance and Transformer-Life Extension on Solar-Rich Low-Voltage Feeders", "Kishor Shinde", "Maharashtra State Electricity Distribution Co (MSEDCL)"],
+            ["36", "2027036", "AI and Digital Superintelligence for Grid Management", "AI-Driven Smart Meter Communication Reliability: Predictive Analytics and Network Optimization for AMI", "Mohit Agarwal", "Tata Power Delhi Distribution Ltd."],
+            ["37", "2027037", "AI and Digital Superintelligence for Grid Management", "Asset Investment Optimization for Enhancing Monsoon Resilience of Urban Distribution Networks", "Hemant Menaria", "Accenture"],
+            ["38", "2027038", "AI and Digital Superintelligence for Grid Management", "Scalable Short-Term Electricity Load Forecasting Using Large-Scale Smart Meter Data: A Comparative Big-Data and Deep Learning Framework", "Yashmeet Baid", "RV University"],
+            ["39", "2027039", "AI and Digital Superintelligence for Grid Management", "Integrated Drone Intelligence for Digitizing and Inspecting Electrical Distribution Assets", "Dipankar Biswas", "TP Southern Odisha Distribution Limited (TPSODL)"],
+            ["40", "2027040", "AI and Digital Superintelligence for Grid Management", "A Hybrid Local-First AMI 2.0 Architecture for Agentic AI in Utility Operations", "Goutham Mohan", "TRC Companies Pvt Ltd"],
+            ["41", "2027041", "AI and Digital Superintelligence for Grid Management", "AI-Driven Parameter Extraction from Tender Documents for Automated SLD Workflow in Substation Engineering", "Mulagapaka Lahari", "L&T Construction"],
+            ["42", "2027042", "AI and Digital Superintelligence for Grid Management", "Smart SLD Automation: AI-Assisted Digitalization, Creation and Editing for Power System Engineering Workflows", "Kartick Chandra Show", "L&T Construction"],
+            ["43", "2027043", "AI and Digital Superintelligence for Grid Management", "Resilience for Driving Reliability: An AI-Enabled Decision Intelligence Framework for Distribution Grid O&M and Planning", "Adarsh Nagarajan", "BSES Rajdhani Power Limited"],
+            ["44", "2027044", "AI and Digital Superintelligence for Grid Management", "Consumer Connect 2.0: Building a Consumer-to-Grid Digital Thread for AI-Ready, Flexible and ESG-Intelligent Distribution Networks", "Munish Sharma", "BSES Rajdhani Power Ltd."],
+            ["45", "2027045", "AI and Digital Superintelligence for Grid Management", "DTDR- Digital Twin-Driven Reliability: Enhancing Distribution Network Reliability with Digital Twins, Distribution automation - Guided Operations, and Predictive Maintenance", "Rajendra Kumar Sahu", "TP Western Odisha Distribution Limited"],
+            ["46", "2027046", "AI and Digital Superintelligence for Grid Management", "Estimation of Low-Voltage Distribution Network Topology and Actionable Phase Redistribution Analytics Using Smart Meter Data", "D. A. Sheth", "Madhya Gujarat Vij Company Limited (MGVCL)"],
+            ["47", "2027047", "AI and Digital Superintelligence for Grid Management", "From Smart Meter Data to Actionable Grid Intelligence: AI-Enabled Analytics and Command, Monitoring and Control Centres (CMCC) in Distribution Utilities", "A.H. Parmar", "Madhya Gujarat Vij Company Limited (MGVCL)"],
+            ["48", "2027048", "AI and Digital Superintelligence for Grid Management", "In-House AI-Enabled CCTV Analysis System for Critical Infrastructure Protection in Smart Grids and Resilient Power Systems", "Swagat Narayan Mohanty", "TP Western Odisha Distribution Limited(TPWODL)"],
+            ["49", "2027049", "AI and Digital Superintelligence for Grid Management", "From Reactive to Autonomous: Operationalizing Digital Twins and Predictive Maintenance in Utility Enterprise Systems", "Ashish Yadav", "NPCL"],
+            ["50", "2027050", "AI and Digital Superintelligence for Grid Management", "How Much Control Should We Hand Over? Graded Autonomy Framework for AI-based Grid Management", "Gaurav Kapoor", "TekUncorked AIIoT Pvt Ltd"],
+            ["51", "2027051", "AI and Digital Superintelligence for Grid Management", "A Satellite-Driven Framework for Net Grid Demand Forecasting in Solar-Integrated Distribution Networks", "Arindam Das", "BioSky Space Innovations Private Limited"],
+            ["52", "2027052", "AI and Digital Superintelligence for Grid Management", "AI Driven Operational Intelligence for Distribution Grids: From Smart Meter Data to Predictive Asset and Anomaly Management", "Ashish Joshi", "BSES Yamuna Power Limited"],
+            ["53", "2027053", "AI and Digital Superintelligence for Grid Management", "Closed-Loop Weather-Aware Adaptive Hybrid AI for Short-Term Load Forecasting in Distribution Grid Operations", "Bharat Adhikary", "TP Northern Odisha Distribution Limited"],
+            ["54", "2027054", "AI and Digital Superintelligence for Grid Management", "Retrieval-Augmented Generation (RAG) for Thermal Power Plant Predictive Maintenance", "Anirban Das", "Ansyst Technology Pvt. Ltd"],
+            ["55", "2027055", "AI and Digital Superintelligence for Grid Management", "Low-Cost IoT-Based Condition Monitoring and Predictive Maintenance Framework for Unmanned /installed Rural 33/11 kV Substations", "RS Selvam", "Stelmec LTD"],
+            ["56", "2027056", "AI and Digital Superintelligence for Grid Management", "Towards Intelligent Smart Grids: AI-Assisted Billing Analytics for Predictive Meter Tamper Detection", "Ishika Tiwari", "CESC Rajasthan"],
+            ["57", "2027057", "AI and Digital Superintelligence for Grid Management", "Agentic AI on a Distribution Grid Digital Twin: Demand Forecasting, Supervised Autonomous Control and Predictive Maintenance for DISCOMs", "Vivek Paliwal", "Crosslynx Technologies Pvt. Ltd."],
+            ["58", "2027058", "AI and Digital Superintelligence for Grid Management", "Rethinking Grid Demand in the Era of Rooftop Solar: A Data-Driven Assessment of Maharashtra", "Shashank Jewalikar", "Maharashtra State Load Despatch Centre (MSLDC)"],
+            ["59", "2027059", "AI and Digital Superintelligence for Grid Management", "Short-Term Electricity Demand Forecasting for Maharashtra Power System Using Machine Learning and Rolling Retraining", "Shashank Jewalikar", "Maharashtra State Load Despatch Centre (MSLDC)"],
+            ["60", "2027060", "AI and Digital Superintelligence for Grid Management", "DRISHTI: SCED Framework for Enhanced Situational Awareness in Maharashtra, India", "Shashank Jewalikar", "Maharashtra State Load Despatch Centre (MSLDC)"],
+            ["61", "2027061", "AI and Digital Superintelligence for Grid Management", "Beyond Thermography: AI-Enabled Asset Health Monitoring", "Om Prakash Rathore", "TP Western Odisha Distribution Limited (TPWODL)"],
+            ["62", "2027062", "AI and Digital Superintelligence for Grid Management", "24/7 Carbon-Free Electricity: A Maturity Model and Implementation Framework for Annual Renewable Claims to Hourly Decarbonised Power Systems", "Jagpreet Walia", "Murdoch University, CFE Energy"],
+            ["63", "2027063", "AI and Digital Superintelligence for Grid Management", "Digital Twin of Power Transformer", "Adesh Golash", "BSES Rajdhani Power Limited, Delhi"],
+            ["64", "2027064", "AI and Digital Superintelligence for Grid Management", "Adaptive Solar Scheduling under Weather Uncertainty in the Indian Power Market", "Harsh Tiwari", "NTPC LIMITED"],
+            ["65", "2027065", "Cyber Security, Quantum Safe and Lattice-Based Cryptography", "Cybersecurity in Electricity Distribution: The Missing Link of the Energy Transition in Latin America", "Joaquín Lazo Sánchez", "San Sebastian University"],
+            ["66", "2027066", "Cyber Security, Quantum Safe and Lattice-Based Cryptography", "Lattice-Based Proxy Re-Encryption for Post-Quantum Migration of Legacy Distributed Energy Resources", "Navneet Singh", "GNA University"],
+            ["67", "2027067", "Cyber Security, Quantum Safe and Lattice-Based Cryptography", "Evaluating a Hybrid Post-Quantum Trust Architecture for OT Systems", "Joshua Danny Koyeerath", "Hitachi Energy"],
+            ["68", "2027068", "Cyber Security, Quantum Safe and Lattice-Based Cryptography", "Post-Quantum Secure Authentication for Smart Grids Using Lattice-Based Cryptography", "Chetan Kumar", "Galgotias University"],
+            ["69", "2027069", "Cyber Security, Quantum Safe and Lattice-Based Cryptography", "Protocol-Aware, Non-Intrusive Anomaly Detection for DNP3-Based Smart Grid SCADA Systems", "Ananya D Shetty", "C-DAC: Centre for Development of Advanced Computing"],
+            ["70", "2027070", "Emerging Space Technologies", "Strategic Frontiers for Data Centres: Determining Sustainable Competitive Advantage Across Land, Orbit and Sea", "Jagath Kumar", "Hitachi Energy Technology service PVT Ltd"],
+            ["71", "2027071", "Grid-Scale and Long-Duration Energy Storage", "Bankable and Resilient Grid-scale Energy Storage for India - A Techno-economic Perspective", "Rashesh Vagadia", "Accenture Strategy & Consulting"],
+            ["72", "2027072", "Grid-Scale and Long-Duration Energy Storage", "Techno-Economic Assessment of a Solar PV Battery Energy Storage System for Peak Power and Demand Side Management", "Dwipen Boruah", "Global Sustainable Energy Solutions India Pvt. Ltd."],
+            ["73", "2027073", "Grid-Scale and Long-Duration Energy Storage", "Deployment of BESS in power sector in India: Use cases and Emerging Scenario", "Devansh", "Amity University, NOIDA"],
+            ["74", "2027074", "Offshore and Floating Wind", "Beyond LCOE: Peak-Hour Value and Premium Offtake to Close India's Offshore Wind Viability Gap", "Aditya Dutt Mishra", "Accenture"],
+            ["75", "2027075", "Autonomous and Zero Emission Vehicles", "Grid Aware Energy Management for Autonomous and Zero Emission Vehicles", "Aashutosh Soni", "Cognizant Technology Solutions Pvt. Ltd."],
+            ["76", "2027076", "Autonomous and Zero Emission Vehicles", "Trip Displacement and Carbon Reduction in Zero Tailpipe Emission Last-Mile Delivery: A Scenario-Based Assessment of Quick Commerce in Indian Cities", "Dwipen Boruah", "Global Sustainable Energy Solutions India"],
+            ["77", "2027077", "Next-Generation Solar", "Integrating Perovskites, Bifacial Modules and Agrivoltaics for Next-Generation Solar Energy Systems", "Subhankar Palit", "Standard Chartered Global Business Services"],
+            ["78", "2027078", "Next-Generation Solar", "SURGE- Solar Uptake through Replicable Grid-enabled Execution", "Dayanand B Vanmore", "TP Western Odisha Distribution Ltd, Odisha"],
+            ["79", "2027079", "Green Hydrogen and Industrial Decarbonisation", "Decarbonisation Pathways for the Indian Steel Industry: Role of Green Hydrogen", "Navpreet Saini", "IRADe"],
+            ["80", "2027080", "Green Hydrogen and Industrial Decarbonisation", "Cost effective green hydrogen and scope of application", "Rajan Varshney", "NTPC"],
+            ["81", "2027081", "Everything to the Grid Energy Systems for the Reimagined Grid", "For the Reimagined Grid: Everything to the Grid Energy Systems", "Gufran Basit", "Persistent Systems"],
+            ["82", "2027082", "Everything to the Grid Energy Systems for the Reimagined Grid", "Measuring Grid Readiness: A Resilience Diagnostic for India Transmission and Distribution System", "Anindita Roy", "Accenture Strategy & Consulting"],
+            ["83", "2027083", "Everything to the Grid Energy Systems for the Reimagined Grid", "Planning Delhi as One System: An Integrated Economic and Network Modelling Framework for Wires and Non-Wires Investment Decisions", "Adarsh Nagarajan", "BSES Rajdhani Power Limited"],
+            ["84", "2027084", "Everything to the Grid Energy Systems for the Reimagined Grid", "Voltage Profile Assessment and Adaptive Voltage Regulation for Distribution Transformer Centers, due to Impact of High Penetration of Decentralized Solar Photovoltaic Systems : A Case Study of MSEDCL Distribution Network at Nagpur.", "Prasad T. Reshme", "MSEDCL"],
+            ["85", "2027085", "Everything to the Grid Energy Systems for the Reimagined Grid", "Space Weather Driven Geomagnetically Induced Currents: A Monitoring and Risk Assessment Framework for Resilient Power Grids in India", "Ajay Kumar", "University of Mumbai/SpaceProbe Pvt Ltd"],
+            ["86", "2027086", "Everything to the Grid Energy Systems for the Reimagined Grid", "Integrated Coordinated Optimization Framework for Grid-to-Vehicle (G2V) and Vehicle-to-Grid (V2G) Operation in Smart Grids", "Shivangi", "IGDTUW"],
+            ["87", "2027087", "Agentic AI-Based VPP-ESS Interconnections for Grid Flexibility", "\"AI-Orchestrated Virtual Power Plants and Energy Storage Systems: Enabling Autonomous Grid Flexibility of the Future\".", "Kumaravelan & Aashutosh Soni", "Cognizant"],
+            ["88", "2027088", "Agentic AI-Based VPP-ESS Interconnections for Grid Flexibility", "Hill Chart-Aware Agentic AI for Hydro BESS Coordination in Solar Wind Virtual Power Plants Providing Secondary Reserve Ancillary Services", "Shubhra Shah", "NHPC Ltd"],
+            ["89", "2027089", "Agentic AI-Based VPP-ESS Interconnections for Grid Flexibility", "AI-Enabled VPP-ESS Architecture for Autonomous Multi-Timescale Grid Flexibility: An NHPC Hydro-PSP-Solar-Wind Framework", "Prakash Chand Sharma", "NHPC LTD"],
+            ["90", "2027090", "New Loads and New Customers", "The Last Free Megawatt: Unlocking Hidden Grid Capacity Before AI Data Centres Consume It", "Abhinav Yadav", "Ernst & Young India"],
+            ["91", "2027091", "New Loads and New Customers", "Design of a Proactive Utility Complaint Management System.", "Akansha Kansal", "Noida Power Company Limited"],
+            ["92", "2027092", "New Loads and New Customers", "GW Scale AI Data Centres, MW Scale EV Charging Stations; and Billions of Humanoid Robots and Trillions of AI Agents", "Anand Kumar", "PTC India Limited"],
+            ["93", "2027093", "New Loads and New Customers", "Open Access Power Transactions for Large-Scale EV Charging Infrastructure in India's Tier-II and Tier-III Urban Centers: Technical Barriers, Techno-Economic Drivers, and an Integrated Roadmap", "Brijesh Singh", "School of Energy and Sustainability Engineering, Symbiosis Skills and Professional University, Pune"],
+            ["94", "2027094", "The Cooling Challenge", "Cooling on Demand: Turning District Cooling into a Flexible Resource for India's Distribution Grid", "Subhojit Sarkar", "Cognizant Technology Solutions Private Limited"],
+            ["95", "2027095", "The Cooling Challenge", "Empirical Assessment of CaaS and DCS for Grid Flexibility", "Srikant Kasturi", "Veolia Engineering and Consulting"],
+            ["96", "2027096", "The Cooling Challenge", "Cost Effective Greener Cooling", "Rajan Varshney", "NTPC"],
+            ["97", "2027097", "Powering Data Centres", "The AI-Ready Grid: Reimagining Power Systems for GW-Scale Data Centres", "Ishita Bansal", "BSES Bhawan"],
+            ["98", "2027098", "Powering Data Centres", "Evaluating Land-Based, Subsea and Orbital Data Centres for Sustainable and Resilient Computing Infrastructure", "Subhankar Palit", "Standard Chartered Global Business Services"],
+            ["99", "2027099", "Powering Data Centres", "From Grid Burden to Grid Asset: Flexible Headroom and Ride-Through Requirements for India's AI Data Centres", "Aditya Dutt Mishra", "Accenture"],
+            ["100", "2027100", "Powering Data Centres", "The Gravity of Compute: How Orbital Data Centers Will Reprice Energy, Land, and Capital", "Vishak Sridharan", "Accenture Strategy & Consulting"],
+            ["101", "2027101", "Wired and Wireless Charging of EVs, Drones, Humanoid Robots and Flying Cars", "Drone Enabled Intelligence for Power Distribution Networks: From Asset Mapping to Predictive Maintenance", "Jignesh Borisagar", "Gujarat Power Research and Development"],
+            ["102", "2027102", "Digital Energy Grids", "Autonomous Device to Device Energy Trading Architecture for India's Digital Grid", "Dyadip Mukhopadhyay", "Cognizant Technology Solutions Pvt. Ltd."],
+            ["103", "2027103", "Everything to the Grid Energy Systems for the Reimagined Grid", "From Urban Resources to Grid Resources: An Intelligent Architecture for the Reimagined Urban Grid", "Hemant Menaria", "Accenture"],
+            ["104", "2027104", "Everything to the Grid Energy Systems for the Reimagined Grid", "Reimagining RMU Switching-one design many deployments", "Sukhendu Dash", "TP Western Odisha Distibution Limited"],
+            ["105", "2027105", "Agentic AI-Based VPP-ESS Interconnections for Grid Flexibility", "Agentic AI-Based VPP-ESS Interconnections: A Multi-Agent Architecture for Autonomous Grid Flexibility", "Praven Kumar V", "Accenture"],
+            ["106", "2027106", "Agentic AI-Based VPP-ESS Interconnections for Grid Flexibility", "Agentic AI-Based VPP-ESS Interconnections", "Himanshu Sinha", "Cognizant Technology Solutions"],
+            ["107", "2027107", "Agentic AI-Based VPP-ESS Interconnections for Grid Flexibility", "Autonomous Multi-Agent Intelligence for Virtual Power Plant and Energy Storage System Coordination in Smart Grids", "Suman Sharma", "SKIT M&G Jaipur"],
+            ["108", "2027108", "Wired and Wireless Charging of EVs, Drones, Humanoid Robots and Flying Cars", "Selecting Wired and Wireless Charging Pathways for Electric Vehicles, Robots, Drones and eVTOL Aircraft", "Subhankar Palit", "Standard Chartered Global Business Services"],
+            ["109", "2027109", "Wired and Wireless Charging of EVs, Drones, Humanoid Robots and Flying Cars", "When Communication Is the Safety Function: Laboratory Evidence of Signal-Integrity Regression and Protocol Fragility in AC and DC EV Chargers", "Jeykishan Kumar K", "Central Power Research Institute"],
+            ["110", "2027110", "Digital Energy Grids", "AI-Based Digital Energy Grids: Digital Twin Enabled Virtual Power Plants for P2P Green Energy Exchange Between Smart Devices", "T. Kesavan", "Easwari Engineering College"],
+            ["111", "2027111", "Digital Energy Grids", "Carbon Aware P2P Electricity Trading on Digital Grids", "Namrata Singh", "TRC Companies (WSP Global)"],
+          ];
+        @endphp
+        <div style="overflow-x: auto;">
+          <table width="100%" cellpadding="5" cellspacing="0" border="1" style="border-collapse: collapse; margin-bottom: 30px; min-width: 1100px;">
+            <thead>
+              <tr>
+                <th colspan="6" style="background: #EF7B00; text-align: center;">Top 111 – TESS 2027 Technical Papers – Selected Abstracts for Full Paper Submission</th>
+              </tr>
+              <tr>
+                <th>S. No.</th>
+                <th>Paper ID</th>
+                <th>Theme</th>
+                <th>Title of the Technical Paper</th>
+                <th>Lead Author</th>
+                <th>Organization</th>
+              </tr>
+            </thead>
+            <tbody>
+              @foreach ($selectedTechnicalPapers as $paper)
+                <tr>
+                  @foreach ($paper as $value)
+                    <td style="vertical-align: top;">{{ $value }}</td>
+                  @endforeach
+                </tr>
+              @endforeach
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   </div>
