@@ -44,7 +44,7 @@
 
             <li>Passport and Visa Copy/ Aadhar Card Mandatory</li>
 
-            <li>Advance Registration Mandatory for ISUW Speakers, Partners, Exhibitors and Delegates with Technical Tour </li>
+            <li>Advance Registration Mandatory for TESS Speakers, Partners, Exhibitors and Delegates with Technical Tour </li>
 
             <li>Technical Tour return timing is subject to traffic. Please book your flights at least 4-5 hours after mentioned time</li>
 
@@ -70,7 +70,7 @@
 
 
 <!-- <div class="k_cheading">
-		<h1>ISUW 2023 <span class="k_greencolor">MASTER CLASSES</span> </h1>
+		<h1>TESS 2023 <span class="k_greencolor">MASTER CLASSES</span> </h1>
 		<h4 style="text-align:center;">28 FEBRUARY 2023 (TUESDAY) </h4>
 		<img src="/public/uploads/images/kborder_bottom.png" alt=""> 
 	</div>
