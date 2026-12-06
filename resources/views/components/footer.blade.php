@@ -42,14 +42,12 @@ color:#EF7B00;
 					 <p><b style="color: white;">Award Ceremony : 09 April 2027</b></p>
 					 <h6 style="color:#4EBC3C; font-size: 17px;"><b>ISGF Innovation Award Categories</b></h6>
                      <ol class="list-group list-group-numbered">
-                     <li>Best Smart Grid Project in India</li>
-                     <li>Most Innovative Renewable Energy Programs/Projects in India</li>
-                     <li>Smart Technology</li>
-                      <li>Emerging Innovation in Electric Mobility Domain</li> 
-                     <li>Adoption of Artificial Intelligence, Machine Learning and Robotic Solutions</li>
-                     <li>Smart Start-up and Incubator of the Year</li>
-                     <li>Innovative Financing For Energy Transition</li>
-                     <li>Waste-to-Energy, including Waste to CNG, Waste to Biogas Projects (W2E)</li>
+                     <li>Best Smart Grid Project in a DISCOM in India</li>
+                     <li>Most Innovative Renewable Energy Programs/Projects in India including Energy Storage Systems (ESS)</li>
+                     <li>Smart Technology for Electricity – Distribution</li>
+                      <li>Smart Technology for Electricity – Domains other than Distribution</li> 
+                     <li>Emerging Innovation in Electric Mobility Domain</li>
+                     <li>Adoption of Artificial Intelligence, Machine Learning, Virtual Reality (VR)/Augmented Reality (AR) and Robotic Solutions</li>
                      <li>Woman in Energy and Utilities</li>
                      <li>ISGF President's Award for the Best Contribution towards Energy Transition in India</li>
                       </ol>
