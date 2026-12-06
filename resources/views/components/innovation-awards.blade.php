@@ -845,7 +845,7 @@ At India Smart Utility Week (ISUW 2022)<br/>Date: 04 MARCH 2022 </h2>
       </div>
       <div class="accordion-body">
         <UL class="theme">
-            <LI><P><B>Read Details:</B> Visit our website: <A href="https://www.isuw.in/innovation-awards" target="_blank">https://www.isuw.in/innovation-awards</A></P></LI>
+            <LI><P><B>Read Details:</B> Visit our website: <A href="https://www.energysingularitysummit.com/innovation-awards" target="_blank">https://www.energysingularitysummit.com/innovation-awards</A></P></LI>
             <LI><P><B>Identify your Category:</B> Read thoroughly the website page and understand the Nomination Categories table with details regarding the award category, eligibility and description. (In case of doubt, please feel free to reach us)</P></LI>
             <LI><P><B>Fill the Nomination Form Online and Submit:</B> Fill each and every detail as asked by us for evaluation of your Nomination by Juries. Nomination Form Link: <a href="https://forms.gle/DvpqgPTSfYtRz9XW9" target="_blank">https://forms.gle/DvpqgPTSfYtRz9XW9</a></P></LI>
             <LI><P><B>Email Us for Queries:</B> Write to us at awards@isuw.in</P></LI>
