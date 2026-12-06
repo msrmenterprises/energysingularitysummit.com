@@ -374,16 +374,17 @@
                   <div class="card-box">
 
                      <div class="ministry">
+                        <h2>TESS 2027 Supported By</h2>
+                        <div class="logo-div">
+                           <p>
+                              <a href="https://www.powermin.gov.in/" target="_blank" rel="noopener noreferrer">
+                                 <img class="aligncenter wp-image-38077" src="https://www.isuw.in/public/uploads/ministries/MOP%20Golden.png" alt="Government of India, Ministry of Power" />
+                              </a>
+                           </p>
+                        </div>
                         <h2>Supported By <br> 
       
                         </h2>
-                           <div class="logo-div">
-                              <p>
-                                 <a href="https://powermin.gov.in/" target="_blank">
-                                    <img class="aligncenter  wp-image-38077" src="http://www.isuw.in/public/uploads/ministries/MOP Golden.png" alt="Goverment of India, Ministry of Power"  />
-                                 </a>  
-                              </p>
-                           </div>
                         <div class="logo-div"><p><a href="https://cea.nic.in/?lang=en" target="_blank"><img class="aligncenter  wp-image-38077" src="http://www.isuw.in/public/uploads/ministries/CEA PNG.png" alt="Ministry of Power"  /></a></p></div>
                         <div class="logo-div">
                            <p>
