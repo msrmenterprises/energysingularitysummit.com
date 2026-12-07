@@ -8,8 +8,8 @@
             <h1>WE3 ASIA <span class="k_greencolor">2027</span></h1>
             <h4 style="text-align:center;">06 APRIL 2027</h4>
             <img src="/public/uploads/images/kborder_bottom.png" alt="" class="img-fluid">
-            <br/>
-            <img src="/public/uploads/images/CROSS.jpg" alt="" class="img-fluid">
+            <!-- <br/>
+            <img src="/public/uploads/images/CROSS.jpg" alt="" class="img-fluid"> -->
             <!-- <br/>
             <img src="/public/uploads/images/Bannerwebasia.jpg?id=1" alt="" class="img-fluid"> -->
             <br/>
