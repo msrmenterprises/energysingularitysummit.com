@@ -1,7 +1,33 @@
 @extends('master')
 @section('content')
 
-<div class="container">
+<style>
+    .ired-page p {
+        text-align: justify;
+        line-height: 1.7;
+    }
+
+    .ired-page ul {
+        margin: 0 0 20px 40px;
+        padding-left: 20px;
+    }
+
+    .ired-page ul ul {
+        margin: 8px 0 0 20px;
+    }
+
+    .ired-page li {
+        margin-bottom: 8px;
+        line-height: 1.6;
+    }
+
+    .ired-page a {
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+</style>
+
+<div class="container ired-page">
     <div class="row justify-content-left">
         <p></p>
         <div class="k_cheading">
