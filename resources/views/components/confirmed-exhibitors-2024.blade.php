@@ -113,6 +113,21 @@
  <div class="col-12">
  <p></p>
 <div class="k_cheading">
+       <h1>TESS 2027<span class="k_greencolor"> EXHIBITOR </span> </h1>
+       <img src="/public/uploads/images/kborder_bottom.png" alt="">
+ </div>
+
+        <div class="partners-grid grid-3">
+            <div class="logo-card"></div>
+            <div class="logo-card">
+                <a href="https://www.sew.ai/" target="_blank" rel="noopener noreferrer">
+                    <img src="/public/uploads/images/sew-grey-logo.png" alt="SEW.AI Global Energy &amp; Water Platform">
+                </a>
+            </div>
+            <div class="logo-card"></div>
+        </div>
+
+ <div class="k_cheading">
       <h1>ISUW 2026<span class="k_greencolor"> EXHIBITORS </span> </h1>
       <img src="/public/uploads/images/kborder_bottom.png" alt=""> 
 </div>
