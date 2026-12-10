@@ -54,6 +54,7 @@ li.gallleryflick{   float:left;    margin-left:30px;   list-style:none;   margin
 }
 </style>
 <div class="tab">
+<button class="tablinks active" onclick="openCity(event, '2026')">2026</button>
 <button class="tablinks" onclick="openCity(event, '2025')">2025</button>
   <button class="tablinks" onclick="openCity(event, '2024')">2024</button>   
   <button class="tablinks" onclick="openCity(event, '2023')">2023</button>    
@@ -66,7 +67,18 @@ li.gallleryflick{   float:left;    margin-left:30px;   list-style:none;   margin
 <div class="container slider_margin1">
 
 <div class="col-md-7">
-  <div id="2025" class="tabcontent" style="display: block;">
+  <div id="2026" class="tabcontent" style="display: block;">
+      <div class="clearfix"></div>
+        <h3 class="p-head">ISUW 2026 Exhibition Gallery
+        </h3>
+        <ul>
+          <a data-flickr-embed="true" data-header="true" data-footer="true" href="https://www.flickr.com/photos/indiasmartgridforum/albums/72177720332671641" title="ISUW_2026: EXHIBITION BOOTHS">
+          <img src="https://live.staticflickr.com/65535/55163673490_13506a1a41_c.jpg" width="800" height="600" alt="ISUW_2026: EXHIBITION BOOTHS"/></a>
+          <script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+        </ul>
+  </div>
+
+  <div id="2025" class="tabcontent">
       <div class="clearfix"></div>
         <h3 class="p-head">ISUW 2025 Exhibition Gallery 
         </h3>
@@ -77,7 +89,7 @@ li.gallleryflick{   float:left;    margin-left:30px;   list-style:none;   margin
         </ul>
   </div>
 
-  <div id="2024" class="tabcontent" style="display: block;">
+  <div id="2024" class="tabcontent">
     <div class="clearfix"></div>
     <h3 class="p-head">ISUW 2024 Exhibition Gallery 
     </h3>
