@@ -13,11 +13,26 @@ li.gallleryflick{   float:left;    margin-left:30px;   list-style:none;   margin
 <p>.responsive .content img{ 	height:226px !important; } h3.p-head{ 	background: #00923f;     color: #FFF;     margin: 45px 32px 15px 0px;  font-size: 18px;  padding: 10px; } iframe.flickr-embed-frame {
     height: 300px !important; min-height: 300px !important; overflow: hidden !important;
 }
+.tabcontent iframe.flickr-embed-frame,
+.tabcontent img {
+  max-width: 100%;
+}
+.gallery-2026 iframe.flickr-embed-frame {
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 4 / 3;
+}
+.gallery-2026 img {
+  height: auto;
+}
 /* Style the tab */
 .tab {
-  overflow: hidden;
-  width: 60%;
-    margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
  /* border: 1px solid #ccc;
   background-color: #f1f1f1; */
 }
@@ -66,8 +81,8 @@ li.gallleryflick{   float:left;    margin-left:30px;   list-style:none;   margin
 </div>
 <div class="container slider_margin1">
 
-<div class="col-md-7">
-  <div id="2026" class="tabcontent" style="display: block;">
+<div class="col-md-7" style="margin: 0 auto;">
+  <div id="2026" class="tabcontent gallery-2026" style="display: block;">
       <div class="clearfix"></div>
         <h3 class="p-head">ISUW 2026 Exhibition Gallery
         </h3>
@@ -100,7 +115,7 @@ li.gallleryflick{   float:left;    margin-left:30px;   list-style:none;   margin
     </ul>
   </div>
 
-  <div id="2023" class="tabcontent" style="display: block;">
+  <div id="2023" class="tabcontent">
     <div class="clearfix"></div>
     <h3 class="p-head">ISUW 2023 Exhibition Gallery 
     </h3>
