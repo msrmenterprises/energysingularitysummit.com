@@ -504,6 +504,21 @@
                            </div>
                         </div>
                      </div>
+                     <h2 class="mt-4">Key Partner 2027</h2>
+
+                     <div class="section-heading-wrap">
+                        <h5 class="section-heading">Platinum Partner</h5>
+                     </div>
+                     <div class="partners-grid grid-3">
+                        <div class="logo-card"></div>
+                        <div class="logo-card">
+                           <a href="https://www.sew.ai/" target="_blank" rel="noopener noreferrer">
+                              <img src="/uploads/images/sew-water.png" alt="SEW.AI Global Energy &amp; Water Platform">
+                           </a>
+                        </div>
+                        <div class="logo-card"></div>
+                     </div>
+
                      <h2 class="mt-4">Key Partners 2026</h2>
                      
                      <div class="section-heading-wrap">
@@ -863,6 +878,20 @@
 
 <section class="page-section isuw-exhibitors">
    <div class="container">
+      <div class="section-title">
+         <h2>TESS 2027 Exhibitor</h2>
+      </div>
+      <div class="partners-grid grid-5">
+         <div class="logo-card"></div>
+         <div class="logo-card"></div>
+         <div class="logo-card">
+            <a href="https://www.sew.ai/" target="_blank" rel="noopener noreferrer">
+               <img src="/public/uploads/images/sew-grey-logo.png" alt="SEW.AI Global Energy &amp; Water Platform">
+            </a>
+         </div>
+         <div class="logo-card"></div>
+         <div class="logo-card"></div>
+      </div>
       <div class="section-title">
          <h2>ISUW 2026 Exhibitors</h2>
       </div>
