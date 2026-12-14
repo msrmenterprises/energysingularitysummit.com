@@ -19,8 +19,8 @@
             The Energy Singularity Summit (TESS) 2027 is an International Conference and Exhibition for the Energy sector, organised by the India Smart Grid Forum (ISGF), building on 12 successful editions of the India Smart Utility Week conducted since 2015. TESS 2027 will be held in New Delhi from 05–10 April 2027, bringing together plenaries, keynotes, roundtables, technical sessions, technical paper presentations, tutorials, and technical tours, alongside bilateral workshops. The 11th edition of the ISGF Innovation Awards will also be held as part of TESS 2027 on 09 April 2027.
         </p>
 
-        <!-- THE RAISE TO AI SINGULARITY -->
-        <h2 class="headingclass"><br><strong>THE RAISE TO AI SINGULARITY</strong></h2>
+        <!-- THE RACE TO AI SINGULARITY -->
+        <h2 class="headingclass"><br><strong>THE RACE TO AI SINGULARITY</strong></h2>
         <p style="text-align:justify;">
             "Singularity" – the point at which artificial intelligence surpasses human cognitive capacity and begins self-directed recursive improvement – is no longer a speculative horizon. Successive generations of frontier AI models now arrive in weeks, not years, each expanding the boundary of what machines can do. The stakes are civilisational: from AI-accelerated scientific discovery and unprecedented productivity to profound questions on accountability, equity and governance. The race toward AI singularity is underway – the question is not whether the world will be transformed but how, how fast, and whether our infrastructure can keep pace.
         </p>
