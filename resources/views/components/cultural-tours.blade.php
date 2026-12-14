@@ -9,7 +9,7 @@
 </style> 
  <div class="k_cheading">
 		<h1>TESS 2027 <span class="k_greencolor">CULTURAL TOURS</span> </h1>
-		<h4 style="text-align:center;">10th April 2026 (Friday)</h4>
+		<h4 style="text-align:center;">10th April 2027 (Saturday)</h4>
 		<img src="/public/uploads/images/kborder_bottom.png" alt=""> 
 	</div>
 	<div class="accordion accordion-flush" id="accordionFlushExample">
@@ -32,7 +32,7 @@
  <div class="accordion-item">
     <h2 class="accordion-header" id="flush-headingOne">
       <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsewinners-2" aria-expanded="false" aria-controls="flush-collapsewinners-2">
-       <H4 style="color: green;"><strong>Cultural Tours - 10th April 2026 (Friday)</strong></style></H4>
+       <H4 style="color: green;"><strong>Cultural Tours - 10th April 2027 (Saturday)</strong></style></H4>
       </button>
     </h2>
     <div id="flush-collapsewinners-2" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
@@ -53,20 +53,8 @@
       
       </table>
       <!-- <p>***Cultural Tours can be booked and paid separately. TESS 2025 venue will have a Travel Desk to book and pay for your cultural tours</p> -->
-      <p>Please Note 
-        <ul style="margin-left:21px">
-            <li>Tour Departure and Arrival will be from TESS 2027 Venue</li>
-
-            <li>Passport and Visa Copy/ Aadhar Card Mandatory</li>
-
-            <li>Advance Registration Mandatory for TESS Speakers, Partners, Exhibitors and Delegates with Technical Tour </li>
-
-            <li>Cultural Tour return timing is subject to traffic. Please book your flights at least 4-5 hours after mentioned time</li>
-
-            <li>Program Under Finalization*</li>
-
-          </ul>
-      </p> 
+      <p><strong>Please Note:</strong></p>
+      <p>A travel agency will be there at the TESS Venue for Cultural tour inquiries, Registration and payment for TESS Speakers, Partners, Exhibitors, Delegates, Utilities and invites.</p>
       </div>
     </div>
   </div>
