@@ -14,8 +14,9 @@
             <img src="/public/uploads/images/Bannerwebasia.jpg?id=1" alt="" class="img-fluid"> -->
             <br/>
             <div class="banner-text" style="margin-top:40px;font-size:17px">
-                <p><strong>WE3 Asia 2027 – 2nd Edition:</strong> 06 April 2027, New Delhi, India</p>
-                <p><strong>The Energy Singularity Summit (TESS) 2027 – 13th Edition:</strong> 05–10 April 2027, New Delhi, India (Earlier Known as India Smart Utility Week (ISUW))</p>
+                <p><strong>WE3 Asia 2027: 2nd Edition:</strong> 06 April 2027, New Delhi, India</p>
+                <p><strong>Organizers:</strong> SEW.AI and India Smart Grid Forum (ISGF)</p>
+                <p><strong>Co-Located at:</strong> The Energy Singularity Summit (TESS) 2027 – 13th Edition from 05 – 10 April 2027, New Delhi, India (Earlier Known as India Smart Utility Week (ISUW))</p>
             </div>
         </div>
 
