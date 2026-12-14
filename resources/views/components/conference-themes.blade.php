@@ -124,7 +124,7 @@
               - <strong>TESS Inauguration</strong><br>
               - TESS Conference &amp; Exhibition<br>
               - Bilateral Workshops<br>
-              - Co-Hosted Event - <strong>IRED</strong><br>
+              - Co-Hosted Event - <strong>IRED Conference</strong><br>
               - TESS Welcome Reception
             </td>
           </tr>
@@ -133,7 +133,7 @@
             <td>
               - TESS Conference &amp; Exhibition<br>
               - Bilateral Workshops<br>
-              - Co-Hosted Event - <strong>IRED</strong>
+              - Co-Hosted Event - <strong>IRED Conference</strong>
             </td>
           </tr>
           <tr>
@@ -141,8 +141,8 @@
             <td>
               - TESS Conference &amp; Exhibition<br>
               - Bilateral Workshops<br>
-              - 11th ISGF Innovation Awards &amp; Gala Dinner<br>
-              - Co-Hosted Event - <strong>IRED</strong>
+              - Co-Hosted Event - <strong>IRED Conference</strong><br>
+              - 11th ISGF Innovation Awards &amp; Gala Dinner
             </td>
           </tr>
           <tr>
@@ -159,7 +159,7 @@
     <div style="margin-top: 40px;">
       <h2 style="color: #198754;">TESS 2027 Conference Themes</h2>
       
-      <h3 style="color: #ed7d31; margin-top: 20px;">Continuing from ISUW</h3>
+      <h3 style="color: #ed7d31; margin-top: 20px;">Continuation from ISUW Themes</h3>
       <ul>
         <li><strong>AI and Digital Superintelligence for Grid Management</strong> — Demand Forecasting, Autonomous Grid Control, Digital Twins and Predictive Maintenance</li>
         <li><strong>Smart Microgrids and Resilient Power Systems</strong> — For Critical Infrastructure and AI</li>
@@ -175,7 +175,7 @@
         <li><strong>Enabling Policies, Regulations and Skilled Workforce</strong> — With Gender Balance for the Energy Singularity Era</li>
       </ul>
 
-      <h3 style="color: #ed7d31; margin-top: 30px;">New for TESS 2027</h3>
+      <h3 style="color: #ed7d31; margin-top: 30px;">New Themes for TESS 2027</h3>
       <p><em>Reflecting the AI-energy convergence at the heart of Energy Singularity:</em></p>
       <ul>
         <li><strong>"Everything to the Grid" Energy Systems</strong> — For the "Reimagined Grid"</li>
@@ -195,7 +195,7 @@
       </ul>
     </div>
 
-    <p style="margin-top: 30px;">To Exhibit during TESS, email us at <a href="mailto:info@energysingularitysummit.com ">info@energysingularitysummit.com </a></p>
+    <p style="margin-top: 30px;">To Partner and Exhibit during TESS, email us at <a href="mailto:info@energysingularitysummit.com ">info@energysingularitysummit.com </a></p>
 
     <p></p>
   </div>
