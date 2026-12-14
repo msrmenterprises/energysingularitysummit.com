@@ -504,7 +504,7 @@
                            </div>
                         </div>
                      </div>
-                     <h2 class="mt-4">Key Partner 2027</h2>
+                     <h2 class="mt-4">Key Partners 2027</h2>
 
                      <div class="section-heading-wrap">
                         <h5 class="section-heading">Platinum Partner</h5>
@@ -879,7 +879,7 @@
 <section class="page-section isuw-exhibitors">
    <div class="container">
       <div class="section-title">
-         <h2>TESS 2027 Exhibitor</h2>
+         <h2>TESS 2027 Exhibitors</h2>
       </div>
       <div class="partners-grid grid-5">
          <div class="logo-card"></div>
@@ -887,6 +887,11 @@
          <div class="logo-card">
             <a href="https://www.sew.ai/" target="_blank" rel="noopener noreferrer">
                <img src="/public/uploads/images/sew-grey-logo.png" alt="SEW.AI Global Energy &amp; Water Platform">
+            </a>
+         </div>
+         <div class="logo-card">
+            <a href="https://indiasmartgrid.org/" target="_blank" rel="noopener noreferrer">
+               <img src="images/2025/ISGF.jpg" alt="ISGF">
             </a>
          </div>
          <div class="logo-card"></div>
@@ -1057,147 +1062,6 @@
          <div class="logo-card"><a href="https://www.apspdcl.in/index.jsp" target="_blank" rel="noopener noreferrer"><img src="images/2025/APSPDCL.png" alt="APSPDCL"></a></div>
          <div class="logo-card"><a href="https://www.mahatransco.in/" target="_blank" rel="noopener noreferrer"><img src="images/2027/MSETCL.png" alt="MSETCL"></a></div>
          <div class="logo-card"><a href="https://dnhddpcl.in/" target="_blank" rel="noopener noreferrer"><img src="images/2027/Dadarhaveli.jpg" alt="DNH and DD Power Corporation Ltd"></a></div>
-      </div>
-   </div>
-</section>
-
-<section class="page-section isuw-exhibitors">
-   <div class="container">
-      <div class="section-title">
-         <h2>ISUW 2025 Participating Utilities</h2>
-      </div>
-      <div class="partners-grid grid-5">
-         <div class="logo-card">
-            <a href="https://www.bsesdelhi.com/web/bypl#loaded" target="_blank" rel="noopener noreferrer">
-               <img src="https://www.isuw.in/public/uploads/utility/1641110101.png" alt="BYPL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.bsesdelhi.com/web/brpl" target="_blank" rel="noopener noreferrer">
-               <img src="https://www.isuw.in/public/uploads/utility/1641110129.png" alt="BRPL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="http://www.tatapower-ddl.com/" target="_blank" rel="noopener noreferrer">
-               <img src="https://www.isuw.in/public/uploads/utility/1641110211.png" alt="Tata Power DDL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.tatapower.com/" target="_blank" rel="noopener noreferrer">
-               <img src="https://www.isuw.in/public/uploads/utility/1641110147.png" alt="Tata Power">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.mgvcl.com/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/MGVCL.png" alt="MGVCL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.tpwesternodisha.com/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/TPCODL.png" alt="TP CODL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.tpnodl.com/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/TPNODL.png" alt="TP NODL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.powergrid.in/en" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/Powergrid.png" alt="Powergrid">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.noidapower.com/Home" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/NPCL.png" alt="NPCL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://uppcl.org/uppcl/en" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/UPPCL.png" alt="UPPCL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.guvnl.com/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/GUVNL.png" alt="GUVNL">
-            </a>
-         </div>
-      
-         <div class="logo-card">
-            <a href="https://dgvcl.com/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/DGVCL.png" alt="DGVCL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.uhbvn.org.in/web/portal/home" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/UHBVN.png" alt="UHBVN">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.dhbvn.org.in/web/portal/home" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/DHBVN.jpg" alt="DHBVN">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://kseb.in/ksebhome" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/KSEB.png" alt="KSEB">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.tpsouthernodisha.com/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/TPSODL.png" alt="TPSODL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://tgnpdcl.com/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/TGNPDCLTelangana.png" alt="TGNPDCL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://tsecl.in/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/Tripura(TSECL).jpg" alt="TSECL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.pvvnl.org/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/PVVNL-Logo.png" alt="PVVNL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.cesc.co.in/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/CESC_Logo.png" alt="CESC">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.mpwz.co.in/#/home" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/MPPKVVCL.png" alt="MPPKVVCL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.mahadiscom.in/en/home/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/MSEDCL.png" alt="MSEDCL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.pgvcl.com/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/PGVCL.jpg" alt="PGVCL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.tpwesternodisha.com/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/TPWODL.png" alt="TPWODL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://www.apspdcl.in/index.jsp" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/APSPDCL.png" alt="APSPDCL">
-            </a>
-         </div>
-         <div class="logo-card">
-            <a href="https://posoco.in/en/" target="_blank" rel="noopener noreferrer">
-               <img src="images/2025/Grid-India.png" alt="Grid-India">
-            </a>
-         </div>
       </div>
    </div>
 </section>
