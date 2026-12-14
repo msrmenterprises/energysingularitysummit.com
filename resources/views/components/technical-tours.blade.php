@@ -9,7 +9,7 @@
 </style> 
  <div class="k_cheading">
 		<h1>TESS 2027 <span class="k_greencolor">Technical Tours</span> </h1>
-		<h4 style="text-align:center;">14th March 2026</h4>
+		<h4 style="text-align:center;">10th April 2027</h4>
 		<img src="/public/uploads/images/kborder_bottom.png" alt=""> 
 	</div>
 	<div class="accordion accordion-flush" id="accordionFlushExample">
