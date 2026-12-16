@@ -26,6 +26,17 @@
    grid-template-columns: repeat(5, 1fr);
 }
 
+.exhibitors-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.exhibitors-grid .logo-card {
+    flex: 0 1 calc((100% - 80px) / 5);
+    max-width: 250px;
+}
+
 .logo-card {
     display: flex;
     align-items: center;
@@ -268,6 +279,10 @@
       grid-template-columns: repeat(3, 1fr);
    }
 
+   .exhibitors-grid .logo-card {
+      flex-basis: calc((100% - 40px) / 3);
+   }
+
    .cohosted-grid {
       gap: 20px;
    }
@@ -297,6 +312,10 @@
    .partners-grid.grid-5 {
         grid-template-columns: 1fr;
     }
+
+   .exhibitors-grid .logo-card {
+      flex-basis: min(100%, 340px);
+   }
 
    .cohosted-grid,
    .cohosted-sub-logos {
@@ -881,9 +900,7 @@
       <div class="section-title">
          <h2>TESS 2027 Exhibitors</h2>
       </div>
-      <div class="partners-grid grid-5">
-         <div class="logo-card"></div>
-         <div class="logo-card"></div>
+      <div class="partners-grid exhibitors-grid">
          <div class="logo-card">
             <a href="https://www.sew.ai/" target="_blank" rel="noopener noreferrer">
                <img src="/public/uploads/images/sew-grey-logo.png" alt="SEW.AI Global Energy &amp; Water Platform">
@@ -894,13 +911,11 @@
                <img src="images/2025/ISGF.jpg" alt="ISGF">
             </a>
          </div>
-         <div class="logo-card"></div>
-         <div class="logo-card"></div>
       </div>
       <div class="section-title">
          <h2>ISUW 2026 Exhibitors</h2>
       </div>
-      <div class="partners-grid grid-5">
+      <div class="partners-grid exhibitors-grid">
          <div class="logo-card">
             <a href="https://www.sew.ai/" target="_blank" rel="noopener noreferrer">
                <img src="http://isuw.in/uploads/images/sew-water.png" alt="SEW">
