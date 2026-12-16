@@ -12,7 +12,7 @@
             <div class="banner-text" style="margin-top:40px;font-size:17px">
                 <p><strong>IRED India 2027:</strong> 06 – 09 April 2027, New Delhi, India</p>
                 <p><strong>Organizers:</strong> DERlab and India Smart Grid Forum (ISGF)</p>
-                <p><strong>Co-Located at:</strong> The Energy Singularity Summit (TESS) 2027 – 13th Edition from 05 – 10 April 2027, New Delhi, India (Earlier Known as India Smart Utility Week (ISUW))</p>
+                <p><strong>Co-Located at:</strong> The Energy Singularity Summit (TESS) 2027 – 13th Edition from 05 – 10 April 2027, New Delhi, India<br><em>(Earlier Known as India Smart Utility Week (ISUW))</em></p>
             </div>
         </div>
 
