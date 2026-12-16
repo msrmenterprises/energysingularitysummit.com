@@ -340,6 +340,8 @@ Route::post('upload-partner', [BannerController::class,'uploadPartner']);
 Route::post('remove-banner', [BannerController::class,'removeBanner']);
 Route::post('disable-banner', [BannerController::class,'updateBannerStatus']);
 Route::post('enable-banner', [BannerController::class,'updateBannerStatus']);
+Route::post('update-banner-order', [BannerController::class,'updateBannerOrder']);
+Route::post('update-banner', [BannerController::class,'updateBanner']);
 Route::post('delete-banner-permanent', [BannerController::class,'deleteBannerPermanent']);
 Route::post('remove-speaker', [SpeakerAdminController::class,'removeSpeaker']);
 Route::post('remove-utility', [UtilityController::class,'removeUtility']);

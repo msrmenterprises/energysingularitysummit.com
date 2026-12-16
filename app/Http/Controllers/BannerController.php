@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 use Illuminate\Support\Facades\DB;
 use URL;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 
 class BannerController extends Controller
@@ -25,7 +26,13 @@ class BannerController extends Controller
          $imageurl = URL::to('/public/uploads/banner/')."/".$imagename;
         $base=base64_decode($request['uploadfile']);
         $request->uploadfile->move(public_path('uploads/banner/'), $imagename);
-        $banners = DB::table('banners')->insert(['BannerUrl'=>$imageurl,'displayBanner'=>'1','ImageAltText'=>$request->altText]);
+         $nextDisplayOrder = ((int) DB::table('banners')->max('displayOrder')) + 1;
+         $banners = DB::table('banners')->insert([
+             'BannerUrl' => $imageurl,
+             'displayBanner' => '1',
+             'ImageAltText' => $request->altText,
+             'displayOrder' => $nextDisplayOrder,
+         ]);
         return "Sucessfully updated";
     }
     /**
@@ -146,6 +153,52 @@ class BannerController extends Controller
             ->update(['displayBanner' => (int) $request->displayBanner]);
 
         return redirect('/admin');
+    }
+
+    /**
+    * Update a banner's homepage display order.
+    *
+    * @param Request $request
+    */
+    public function updateBannerOrder(Request $request): RedirectResponse
+    {
+        $validated = $request->validate([
+            'bannerId' => 'required|integer|exists:banners,bannerId',
+            'displayOrder' => 'required|integer|min:1',
+        ]);
+
+        DB::table('banners')
+            ->where('bannerId', $validated['bannerId'])
+            ->update(['displayOrder' => $validated['displayOrder']]);
+
+        return redirect()->back()->with('status', 'Banner display order updated.');
+    }
+
+    /**
+    * Replace a banner image and update its alternative text.
+    *
+    * @param Request $request
+    */
+    public function updateBanner(Request $request): RedirectResponse
+    {
+        $validated = $request->validate([
+            'bannerId' => 'required|integer|exists:banners,bannerId',
+            'uploadfile' => 'required|image|mimes:jpg,jpeg,png,webp|max:10240',
+            'altText' => 'required|string|max:100',
+        ]);
+
+        $uploadedFile = $request->file('uploadfile');
+        $imageName = $uploadedFile->hashName();
+        $uploadedFile->move(public_path('uploads/banner/'), $imageName);
+
+        DB::table('banners')
+            ->where('bannerId', $validated['bannerId'])
+            ->update([
+                'BannerUrl' => URL::to('/public/uploads/banner/' . $imageName),
+                'ImageAltText' => $validated['altText'],
+            ]);
+
+        return redirect()->back()->with('status', 'Banner updated successfully.');
     }
 
     /**

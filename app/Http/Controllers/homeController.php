@@ -10,6 +10,7 @@ class homeController extends Controller
     {
       $banners = DB::table('banners')
         ->orderByDesc('displayBanner')
+        ->orderBy('displayOrder')
         ->orderBy('bannerId')
         ->get();
       $speakersr24 = DB::table('speakers2027')->get();

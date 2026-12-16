@@ -42,6 +42,77 @@
     border-radius: 8px;
     font-size: 13px;
   }
+
+  .flash-error {
+    margin: 8px 0 12px;
+    padding: 10px 12px;
+    border: 1px solid #f1c6c6;
+    background: #fff0f0;
+    color: #8a2332;
+    border-radius: 8px;
+    font-size: 13px;
+  }
+
+  .flash-error ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  .banner-image-full {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--primary);
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .banner-order {
+    margin-top: 10px;
+  }
+
+  .banner-order-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .banner-order-controls .input-field {
+    max-width: 90px;
+  }
+
+  .banner-update {
+    margin-top: 12px;
+  }
+
+  .banner-image-dialog {
+    max-width: 95vw;
+    max-height: 95vh;
+    padding: 44px 12px 12px;
+    border: 0;
+    border-radius: 12px;
+    background: #fff;
+  }
+
+  .banner-image-dialog::backdrop {
+    background: rgba(15, 23, 42, 0.8);
+  }
+
+  .banner-image-dialog img {
+    display: block;
+    max-width: min(90vw, 1400px);
+    max-height: 85vh;
+    object-fit: contain;
+  }
+
+  .banner-image-dialog-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+  }
 </style>
 </head>
 <body>
@@ -49,10 +120,19 @@
 
 <div class="admin-page">
   <h1 class="page-title">Banner Management</h1>
-  <p class="page-subtitle">Review all banners, monitor status, and enable or disable visibility on the homepage.</p>
+  <p class="page-subtitle">Review banners, set their display order (lower numbers appear first), and enable or disable homepage visibility.</p>
 
   @if (session('status'))
   <div class="flash-status">{{ session('status') }}</div>
+  @endif
+  @if ($errors->any())
+  <div class="flash-error" role="alert">
+    <ul>
+      @foreach ($errors->all() as $error)
+      <li>{{ $error }}</li>
+      @endforeach
+    </ul>
+  </div>
   @endif
 
   <div class="stats">
@@ -71,8 +151,8 @@
           @foreach ($banners as $banner)
           <article class="admin-card">
             <img src="{{$banner->BannerUrl}}" alt="{{$banner->ImageAltText}}">
+            <button class="banner-image-full" type="button" data-image-url="{{$banner->BannerUrl}}" data-image-alt="{{$banner->ImageAltText}}">View Full Image</button>
             <div class="card-meta">
-              <div><strong>ID:</strong> {{$banner->bannerId}}</div>
               <div>
                 <strong>Status:</strong>
                 @if ($banner->displayBanner==1)
@@ -82,6 +162,28 @@
                 @endif
               </div>
             </div>
+            <form class="banner-order" method="POST" action="{{url('update-banner-order')}}">
+              @csrf
+              <input type="hidden" name="bannerId" value="{{$banner->bannerId}}">
+              <label class="form-label" for="display-order-{{$banner->bannerId}}">Display order</label>
+              <div class="banner-order-controls">
+                <input class="input-field" type="number" id="display-order-{{$banner->bannerId}}" name="displayOrder" min="1" value="{{$banner->displayOrder}}" required>
+                <button class="btn btn-primary" type="submit">Save Order</button>
+              </div>
+            </form>
+            <form class="banner-update" method="POST" action="{{url('update-banner')}}" enctype="multipart/form-data">
+              @csrf
+              <input type="hidden" name="bannerId" value="{{$banner->bannerId}}">
+              <div class="form-row">
+                <label class="form-label" for="replace-banner-image-{{$banner->bannerId}}">Replace image</label>
+                <input class="input-field" type="file" name="uploadfile" id="replace-banner-image-{{$banner->bannerId}}" accept="image/jpeg,image/png,image/webp" required>
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="replace-banner-alt-{{$banner->bannerId}}">Alt text</label>
+                <input class="input-field" type="text" name="altText" id="replace-banner-alt-{{$banner->bannerId}}" value="{{$banner->ImageAltText}}" maxlength="100" required>
+              </div>
+              <button class="btn btn-primary" type="submit">Update Banner</button>
+            </form>
             <div class="banner-action">
               @if ($banner->displayBanner==1)
               <form method="POST" action="{{url('disable-banner')}}" enctype="multipart/form-data">
@@ -132,6 +234,31 @@
     </section>
   </div>
 </div>
+<dialog class="banner-image-dialog" id="banner-image-dialog" aria-label="Banner image preview">
+  <button class="btn btn-primary banner-image-dialog-close" type="button">Close</button>
+  <img id="banner-image-dialog-preview" src="" alt="">
+</dialog>
+<script>
+  const bannerImageDialog = document.getElementById('banner-image-dialog');
+  const bannerImageDialogPreview = document.getElementById('banner-image-dialog-preview');
+  const bannerImageDialogClose = bannerImageDialog.querySelector('.banner-image-dialog-close');
+
+  document.querySelectorAll('.banner-image-full').forEach((button) => {
+    button.addEventListener('click', () => {
+      bannerImageDialogPreview.src = button.dataset.imageUrl;
+      bannerImageDialogPreview.alt = button.dataset.imageAlt || '';
+      bannerImageDialog.showModal();
+    });
+  });
+
+  bannerImageDialogClose.addEventListener('click', () => bannerImageDialog.close());
+  bannerImageDialog.addEventListener('click', (event) => {
+    if (event.target === bannerImageDialog) {
+      bannerImageDialog.close();
+    }
+  });
+  bannerImageDialog.addEventListener('close', () => bannerImageDialogPreview.removeAttribute('src'));
+</script>
 @include('admin.adminFooter')
 </body>
 </html>

@@ -15,3 +15,5 @@ yarn-error.log
 
 
 dev.sh
+/start-local.sh
+/database/*.sql

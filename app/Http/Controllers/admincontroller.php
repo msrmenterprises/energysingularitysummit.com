@@ -26,7 +26,10 @@ class admincontroller extends Controller
           $query->where('displayBanner', 0);
         }
 
-        $banners = $query->get();
+        $banners = $query
+          ->orderBy('displayOrder')
+          ->orderBy('bannerId')
+          ->get();
         $totalCount = DB::table('banners')->count();
         $activeCount = DB::table('banners')->where('displayBanner', 1)->count();
         $disabledCount = DB::table('banners')->where('displayBanner', 0)->count();
