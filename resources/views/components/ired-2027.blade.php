@@ -9,6 +9,7 @@
             <h4 style="text-align:center;">06 – 09 APRIL 2027</h4>
             <img src="/public/uploads/images/kborder_bottom.png" alt="" class="img-fluid">
             <br>
+            <img src="/public/uploads/images/ired-india-2027-banner.jpg" alt="IRED India 2027 co-hosted event at The Energy Singularity Summit, 05–10 April 2027 in New Delhi" class="img-fluid" style="display:block;width:100%;height:auto;margin:18px auto 0;">
             <div class="banner-text" style="margin-top:40px;font-size:17px">
                 <p><strong>IRED India 2027:</strong> 06 – 09 April 2027, New Delhi, India</p>
                 <p><strong>Organizers:</strong> DERlab and India Smart Grid Forum (ISGF)</p>
