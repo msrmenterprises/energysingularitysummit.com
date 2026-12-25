@@ -840,7 +840,7 @@ At India Smart Utility Week (ISUW 2022)<br/>Date: 04 MARCH 2022 </h2>
     </h2>
     <div id="flush-collapsethree" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
       <div class="accordion-body">
-        <P STYLE="margin-bottom: 0in"><img src="images/2026/selection-process-2027.jpg" alt="ISGF Innovation Awards 2027 selection process and key dates" style="max-width: 100%; height: auto;"></P>
+        <P STYLE="margin-bottom: 0in"><img src="/images/2026/selection-process-2027.jpg" alt="ISGF Innovation Awards 2027 selection process and key dates" style="max-width: 100%; height: auto;"></P>
         <P STYLE="margin-bottom: 0in"></P>
       </div>
       <div class="accordion-body">
