@@ -704,7 +704,7 @@ At India Smart Utility Week (ISUW 2022)<br/>Date: 04 MARCH 2022 </h2>
     </h2>
     <div id="flush-collapseselection" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
       <div class="accordion-body">
-        <P STYLE="margin-bottom: 0in"><IMG SRC="/images/2026/selection5.png?id=2"></P>
+        <P STYLE="margin-bottom: 0in"><IMG SRC="/images/2026/SelectionProcess2027.jpg?id=2"></P>
         <P STYLE="margin-bottom: 0in"><BR></P>
       </div>
     </div>
@@ -751,7 +751,7 @@ At India Smart Utility Week (ISUW 2022)<br/>Date: 04 MARCH 2022 </h2>
         <table class="info-table">
             <tr>
                 <td style="width:377px;"><B>APPLY BEFORE</B></td>
-                <td style="width:644px;">28 Dec 2026</td>
+                <td style="width:644px;">Nomination Date Extended to 10 January 2027</td>
             </tr>
             <tr>
                 <td><B>JURY PRESENTATION (ROUND 2)</B></td>
