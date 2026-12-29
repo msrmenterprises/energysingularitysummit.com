@@ -840,7 +840,7 @@ At India Smart Utility Week (ISUW 2022)<br/>Date: 04 MARCH 2022 </h2>
     </h2>
     <div id="flush-collapsethree" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
       <div class="accordion-body">
-        <P STYLE="margin-bottom: 0in"><img src="/images/2026/selection-process-2027.jpg" alt="ISGF Innovation Awards 2027 selection process and key dates" style="max-width: 100%; height: auto;"></P>
+        <P STYLE="margin-bottom: 0in"><img src="/images/2026/how-to-apply-2027.png" alt="Visit the website, read the page, choose your category, complete the online nomination form and submit it" style="max-width: 100%; height: auto;"></P>
         <P STYLE="margin-bottom: 0in"></P>
       </div>
       <div class="accordion-body">
@@ -871,7 +871,7 @@ At India Smart Utility Week (ISUW 2022)<br/>Date: 04 MARCH 2022 </h2>
             1) For more details, Winner selection procedure and to submit Nomination, please visit:
             <a href="https://isuw.in/innovation-awards/" target="_blank">https://isuw.in/innovation-awards</a><br/>
             2) Direct link for nomination form: <a href="https://forms.gle/DvpqgPTSfYtRz9XW9" target="_blank">Click Here</a><br/>
-            3) Last date to apply for Online Nominations is <b>28 Dec 2026</b><br/>
+            3) <b>Nomination Date Extended to 10 January 2027</b><br/>
             4) For queries, please write to us at <a href="mailto:awards@isuw.in">awards@isuw.in</a>
         </p>
       </div>
